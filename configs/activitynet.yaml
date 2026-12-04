@@ -1,0 +1,15 @@
+dataset: activitynet
+seed: 1
+lr: 2.5e-05
+tau_init: 0.026250000000000002
+weight_decay: 0.01
+temperature_lr_multiplier: 0.1
+batch_videos: 128
+max_epochs: 60
+patience: 10
+scheduler: warmup_cosine
+warmup_epochs: 2
+min_lr_ratio: 0.1
+tc_distance: 15.0
+tc_angle: 30.0
+hard_loss_weight: 1.0

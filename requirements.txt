@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.0.1+cu118
+triton==2.0.0
+numpy==1.26.4
+h5py==3.10.0
+PyYAML==6.0.2
+setuptools==68.2.2
